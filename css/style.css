@@ -1,0 +1,125 @@
+body{
+    background-color:blanchedalmond
+}
+header{
+    display:flex;
+
+}
+img{
+    padding: 2%;
+}
+h1{
+    background-color: brown;
+    padding: 30px;
+    width: 100%;
+    text-align: center;
+    
+}
+div{
+    display :flex;
+}
+aside{
+    background-color: burlywood;
+    padding: 15px;
+  
+   
+}
+p{
+    background-color: burlywood;
+   padding : 20px;
+   margin:1px;
+
+}
+form{
+    background-color: burlywood;
+    padding: 20px;
+    text-align: center;
+    height: 100vh;
+}
+
+ .container {
+        background: #deb887;
+        margin: 30px;
+        padding: 40px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    /* Card */
+    .card {
+        background: white;
+          width: 180px;
+        height: 120px;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+    }
+button:hover{
+    background-color: black;
+    color: white;
+    
+   
+}
+ .poll-card {
+    background: white;
+      padding: 15px;
+       display: flex;
+    flex-direction: column;
+    }
+
+  .status {
+      color: green;
+      font-weight: bold;
+    }
+.candidate-container{
+    background: white;
+      padding: 15px;
+       display: flex;
+    flex-direction: column;
+}
+.candidate-card{
+    background: white;
+      padding: 15px;
+       display: flex;
+    flex-direction: column;
+}
+table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: #007bff;
+      color: white;
+    }
+
+    .winner {
+      background: #d4edda;
+      font-weight: bold;
+      color: green;
+    }
+
+    .bar {
+      width: 100%;
+      background: #ddd;
+      height: 15px;
+      border-radius: 10px;
+    }
+
+    .fill {
+      height: 15px;
+      border-radius: 10px;
+      background: #28a745;
+    }
